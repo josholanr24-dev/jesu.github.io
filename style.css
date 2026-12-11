@@ -1,0 +1,12 @@
+body {
+  background-color: lightgrey;
+  font-family: sans-serif;
+<head>
+    <link rel="stylesheet" href="style.css">
+    <title>Colors</title>
+  </head>
+  <body>
+    <div class="box col1"></div>
+    function setup() {
+createCanvas(400, 400);
+background("yellow");
